@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+*.pyc
+.DS_Store
+
+# Local databases and development backups
+*.db
+*.sqlite
+*.sqlite3
+*.backup*
+*.pre-*
+*.before-*
+*.step*-backup
+*.debug-backup*
+
+# Debug backups
+*.debug-backup*

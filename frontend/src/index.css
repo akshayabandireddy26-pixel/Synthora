@@ -1,0 +1,849 @@
+
+/* SYNTHORA Evidence Explorer */
+.evidence-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 8px 0;
+}
+
+.evidence-card {
+  padding: 20px;
+  border: 1px solid #e8e6df;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.evidence-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.evidence-score {
+  font-size: 11px;
+  color: #77766f;
+}
+
+.evidence-card h3 {
+  margin: 0 0 9px;
+  color: #252521;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.evidence-card p {
+  margin: 0 0 14px;
+  color: #77766f;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.evidence-card a {
+  color: #565b50;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.evidence-card a:hover {
+  text-decoration: underline;
+}
+
+
+/* SYNTHORA evidence and agent results */
+.evidence-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+.evidence-card, .agent-analysis {
+  padding: 20px;
+  border: 1px solid var(--border, #e7e4dc);
+  border-radius: 12px;
+  background: var(--surface, #fff);
+}
+.evidence-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+.evidence-score {
+  font-size: 12px;
+  color: #77756e;
+}
+.evidence-card h3 {
+  margin: 12px 0 8px;
+}
+.evidence-card p, .agent-analysis p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+  color: #66645e;
+}
+.evidence-card a {
+  display: inline-block;
+  margin-top: 8px;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.agent-analysis {
+  margin-top: 18px;
+}
+
+
+/* Readable Markdown research report */
+.ai-answer {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.ai-answer h1,
+.ai-answer h2,
+.ai-answer h3 {
+  margin: 24px 0 12px;
+  line-height: 1.3;
+  color: #252521;
+}
+.ai-answer h1 { font-size: 1.5rem; }
+.ai-answer h2 { font-size: 1.2rem; }
+.ai-answer h3 { font-size: 1.05rem; }
+.ai-answer p {
+  margin: 0 0 14px;
+  line-height: 1.75;
+}
+.ai-answer ul,
+.ai-answer ol {
+  padding-left: 24px;
+  margin: 10px 0 18px;
+}
+.ai-answer li {
+  padding-left: 4px;
+  margin-bottom: 9px;
+  line-height: 1.65;
+}
+.ai-answer strong {
+  color: #252521;
+  font-weight: 650;
+}
+.ai-answer hr {
+  border: 0;
+  border-top: 1px solid #e7e4dc;
+  margin: 20px 0;
+}
+
+
+/* Consistent Markdown formatting for all research tabs */
+.markdown-content {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  color: #252521;
+  line-height: 1.35;
+  margin: 20px 0 10px;
+}
+.markdown-content h1 { font-size: 1.3rem; }
+.markdown-content h2 { font-size: 1.12rem; }
+.markdown-content h3 { font-size: 1rem; }
+.markdown-content p {
+  margin: 0 0 12px;
+  line-height: 1.7;
+}
+.markdown-content ul,
+.markdown-content ol {
+  padding-left: 23px;
+  margin: 10px 0 16px;
+}
+.markdown-content li {
+  margin-bottom: 8px;
+  padding-left: 3px;
+  line-height: 1.65;
+}
+.markdown-content strong {
+  color: #252521;
+  font-weight: 650;
+}
+.markdown-content hr {
+  border: 0;
+  border-top: 1px solid #e7e4dc;
+  margin: 18px 0;
+}
+
+
+/* SYNTHORA refined motion system */
+.result-panel {
+  overflow: hidden;
+}
+
+.result-tabs button {
+  transition: color .2s ease, background .2s ease, border-color .2s ease;
+}
+
+.result-tabs button:hover {
+  color: #252521;
+}
+
+.evidence-list {
+  gap: 16px;
+}
+
+.evidence-card {
+  position: relative;
+  transition: border-color .25s ease, box-shadow .25s ease,
+              background .25s ease;
+  will-change: transform;
+}
+
+.evidence-card:hover {
+  border-color: #c9c5b9;
+  box-shadow: 0 10px 28px rgba(37, 37, 33, .055);
+  background: #fffefa;
+}
+
+.evidence-score {
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: #f2f1ec;
+  letter-spacing: .02em;
+}
+
+.evidence-card a {
+  transition: color .2s ease, opacity .2s ease;
+}
+
+.evidence-card a:hover {
+  opacity: .65;
+}
+
+.agent-analysis {
+  background: #fffefa;
+  border-color: #e6e2d8;
+  line-height: 1.75;
+}
+
+.markdown-content {
+  line-height: 1.75;
+  color: #66645e;
+  overflow-wrap: anywhere;
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  color: #292923;
+  line-height: 1.4;
+  margin: 22px 0 11px;
+}
+
+.markdown-content h1 { font-size: 1.3rem; }
+.markdown-content h2 { font-size: 1.12rem; }
+.markdown-content h3 { font-size: 1rem; }
+
+.markdown-content p {
+  margin: 0 0 13px;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  padding-left: 23px;
+  margin: 10px 0 18px;
+}
+
+.markdown-content li {
+  padding-left: 4px;
+  margin-bottom: 9px;
+}
+
+.markdown-content strong {
+  color: #302f29;
+  font-weight: 650;
+}
+
+.markdown-content hr {
+  border: 0;
+  border-top: 1px solid #e8e5dc;
+  margin: 20px 0;
+}
+
+.export-button {
+  transition: transform .2s ease, background .2s ease;
+}
+
+.export-button:hover {
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .evidence-card,
+  .result-tabs button,
+  .evidence-card a,
+  .export-button {
+    transition: none !important;
+  }
+}
+
+/* ===== SYNTHORA VISIBLE INTERACTION EFFECTS ===== */
+
+/* Evidence cards */
+.evidence-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.35s cubic-bezier(.2,.8,.2,1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease !important;
+}
+
+.evidence-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    115deg,
+    transparent 15%,
+    rgba(211, 185, 125, 0.22) 45%,
+    transparent 75%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.7s ease;
+}
+
+.evidence-card:hover {
+  transform: translateY(-9px) scale(1.015) !important;
+  border-color: #c4a96b !important;
+  box-shadow:
+    0 15px 35px rgba(50, 43, 25, 0.12),
+    0 0 18px rgba(196, 169, 107, 0.20) !important;
+}
+
+.evidence-card:hover::before {
+  transform: translateX(120%);
+}
+
+/* Agent analysis panel */
+.agent-analysis {
+  transition: all 0.35s ease !important;
+}
+
+.agent-analysis:hover {
+  transform: translateY(-5px);
+  border-color: #c4a96b !important;
+  box-shadow: 0 12px 30px rgba(50, 43, 25, 0.10);
+}
+
+/* Buttons */
+button {
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    background 0.22s ease !important;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(75, 65, 42, 0.13);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+/* Result tabs */
+.result-tabs button:hover {
+  background: #eeece4;
+  box-shadow: 0 0 14px rgba(196, 169, 107, 0.20);
+}
+
+.result-tabs button.selected {
+  box-shadow: 0 3px 14px rgba(196, 169, 107, 0.18);
+}
+
+/* Export button shine */
+.export-button {
+  position: relative;
+  overflow: hidden;
+}
+
+.export-button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 70%;
+  height: 100%;
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgba(255,255,255,0.55),
+    transparent
+  );
+  transition: left 0.65s ease;
+}
+
+.export-button:hover::after {
+  left: 140%;
+}
+
+/* Smooth entrance for result area */
+.result-panel {
+  animation: synthoraPanelEnter 0.65s ease both;
+}
+
+@keyframes synthoraPanelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ===== SYNTHORA CURSOR-TRACKING EXPERIENCE ===== */
+
+.cursor-reactive {
+  position: relative;
+  isolation: isolate;
+  translate: var(--mag-x, 0px) var(--mag-y, 0px);
+  transition:
+    translate 180ms ease,
+    border-color 220ms ease,
+    box-shadow 220ms ease !important;
+}
+
+.cursor-reactive::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 1;
+  background: radial-gradient(
+    240px circle at var(--pointer-x, 50%) var(--pointer-y, 50%),
+    rgba(205, 177, 116, 0.25),
+    rgba(205, 177, 116, 0.08) 42%,
+    transparent 75%
+  );
+  transition: opacity 200ms ease;
+}
+
+.cursor-reactive > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Sidebar magnetic navigation */
+.sidebar .nav-item.cursor-reactive,
+.sidebar .recent-list button.cursor-reactive {
+  color: #292923;
+  text-shadow: 0 0 12px rgba(190, 158, 91, 0.22);
+  box-shadow: 0 5px 18px rgba(100, 83, 48, 0.09);
+}
+
+/* Logo response */
+.brand.cursor-reactive .brand-mark-modern {
+  filter: drop-shadow(0 0 9px rgba(193, 161, 95, 0.55));
+  transform: scale(1.055);
+}
+
+.brand-mark-modern {
+  transition: filter 250ms ease, transform 250ms ease;
+}
+
+.brand.cursor-reactive .brand-word {
+  letter-spacing: 0.045em;
+}
+
+/* Agent and content cards */
+.agent-mini.cursor-reactive,
+.evidence-card.cursor-reactive,
+.usage-card.cursor-reactive,
+.coming-card.cursor-reactive {
+  border-color: #c5a96d !important;
+  box-shadow:
+    0 9px 28px rgba(55, 46, 28, 0.10),
+    0 0 20px rgba(196, 169, 107, 0.18) !important;
+}
+
+/* Main research panels */
+.research-live.cursor-reactive,
+.result-panel.cursor-reactive {
+  box-shadow:
+    0 12px 35px rgba(55, 46, 28, 0.07),
+    0 0 25px rgba(196, 169, 107, 0.12);
+}
+
+/* Text interaction */
+.nav-item,
+.recent-list button,
+.agent-mini-copy b,
+.brand-word,
+.top-left b {
+  transition: color 220ms ease, letter-spacing 220ms ease;
+}
+
+.nav-item:hover,
+.recent-list button:hover {
+  color: #9a783e !important;
+}
+
+/* Smooth return when cursor leaves */
+.cursor-reactive:not(:hover)::after {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-reactive,
+  .brand-mark-modern {
+    translate: none !important;
+    transition: none !important;
+  }
+}
+
+/* ===== SYNTHORA LIVE CURSOR LIGHTING ===== */
+
+.cursor-light {
+  position: relative;
+  isolation: isolate;
+  transform: translate(var(--rx, 0px), var(--ry, 0px));
+  transition:
+    transform .22s ease,
+    border-color .25s ease,
+    box-shadow .25s ease !important;
+}
+
+.cursor-light::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: inherit;
+  background: radial-gradient(
+    230px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(207, 177, 112, .32),
+    rgba(207, 177, 112, .10) 45%,
+    transparent 78%
+  );
+  opacity: 1;
+}
+
+.cursor-light:hover {
+  border-color: #c5a66a !important;
+  box-shadow:
+    0 10px 30px rgba(40, 35, 25, .10),
+    0 0 22px rgba(207, 177, 112, .22) !important;
+}
+
+/* Sidebar text lighting */
+.sidebar .nav-item.cursor-light,
+.sidebar .recent-list button.cursor-light {
+  color: #9a783e !important;
+  text-shadow: 0 0 12px rgba(207, 177, 112, .40);
+  letter-spacing: .025em;
+}
+
+/* Logo lighting */
+.brand.cursor-light .brand-mark-modern {
+  filter:
+    drop-shadow(0 0 7px rgba(207,177,112,.8))
+    drop-shadow(0 0 17px rgba(207,177,112,.45));
+  transform: scale(1.08);
+}
+
+.brand.cursor-light .brand-word {
+  color: #9a783e;
+  text-shadow: 0 0 14px rgba(207,177,112,.3);
+}
+
+/* Agent cards */
+.agent-mini.cursor-light,
+.evidence-card.cursor-light,
+.eval-card.cursor-light {
+  transform: translateY(-6px) scale(1.015);
+}
+
+/* Headings and labels */
+h1:hover,
+h2:hover,
+h3:hover,
+.agent-mini-copy b:hover,
+.section-kicker:hover {
+  color: #a18248;
+  text-shadow: 0 0 16px rgba(207,177,112,.28);
+  transition: color .25s ease, text-shadow .25s ease;
+}
+
+/* Interactive navigation */
+.sidebar .nav-item,
+.sidebar .recent-list button,
+.brand,
+.new-research {
+  will-change: transform;
+  transition: all .25s ease;
+}
+
+/* Spotlight for main workspace */
+.research-live.cursor-light,
+.result-panel.cursor-light,
+.coming-card.cursor-light {
+  box-shadow:
+    0 12px 35px rgba(40,35,25,.08),
+    0 0 28px rgba(207,177,112,.20);
+}
+
+/* Accessible motion */
+@media (prefers-reduced-motion: reduce) {
+  .cursor-light,
+  .cursor-light::after {
+    transition: none !important;
+  }
+}
+
+/* =========================================
+   SYNTHORA — PREMIUM DARK CINEMATIC THEME
+   ========================================= */
+
+:root {
+  color-scheme: dark;
+  --dark-bg: #0b0d10;
+  --dark-panel: #12161b;
+  --dark-card: #171c22;
+  --dark-hover: #202730;
+  --dark-border: #29313a;
+  --dark-text: #f0eee8;
+  --dark-muted: #969da7;
+  --dark-gold: #d2b477;
+  --dark-gold-soft: rgba(210,180,119,.16);
+}
+
+html, body, #root {
+  background: var(--dark-bg) !important;
+  color: var(--dark-text) !important;
+}
+
+body {
+  color-scheme: dark;
+}
+
+.app-shell {
+  background:
+    radial-gradient(ellipse at 75% 5%, rgba(105,85,48,.12), transparent 38%),
+    var(--dark-bg) !important;
+  color: var(--dark-text) !important;
+}
+
+.sidebar {
+  background: #101419 !important;
+  border-right: 1px solid var(--dark-border) !important;
+  color: var(--dark-text) !important;
+}
+
+.main-area {
+  background: transparent !important;
+  color: var(--dark-text) !important;
+}
+
+.topbar {
+  background: rgba(13,16,20,.92) !important;
+  border-bottom: 1px solid var(--dark-border) !important;
+  color: var(--dark-text) !important;
+  backdrop-filter: blur(18px);
+}
+
+.page-content,
+.workspace-page,
+.secondary-page {
+  color: var(--dark-text) !important;
+}
+
+h1, h2, h3, h4, b, strong,
+.brand-word, .top-left b,
+.agent-mini-copy b {
+  color: var(--dark-text);
+}
+
+p, .hero-sub, .breadcrumb,
+.nav-label, .recent-list button,
+.agent-mini-copy span,
+.app-footer {
+  color: var(--dark-muted);
+}
+
+.brand-word span {
+  color: var(--dark-gold) !important;
+}
+
+.nav-item,
+.recent-list button {
+  color: #b8bec6 !important;
+  background: transparent !important;
+}
+
+.nav-item:hover,
+.nav-item.active,
+.recent-list button:hover {
+  color: var(--dark-gold) !important;
+  background: var(--dark-gold-soft) !important;
+}
+
+.new-research {
+  background: linear-gradient(135deg,#d5bb83,#a98b52) !important;
+  color: #17140e !important;
+  border: 1px solid #e0c993 !important;
+}
+
+.new-research span {
+  color: #302718 !important;
+}
+
+.usage-card,
+.profile,
+.coming-card,
+.eval-card,
+.agent-mini,
+.research-live,
+.result-panel,
+.evidence-card,
+.agent-analysis,
+.export-button,
+.live-question {
+  background: var(--dark-card) !important;
+  color: var(--dark-text) !important;
+  border-color: var(--dark-border) !important;
+}
+
+.usage-card p,
+.coming-card p,
+.eval-card p,
+.evidence-card p {
+  color: var(--dark-muted) !important;
+}
+
+.result-tabs button {
+  color: var(--dark-muted) !important;
+  background: #171c22 !important;
+  border-color: var(--dark-border) !important;
+}
+
+.result-tabs button.selected,
+.result-tabs button:hover {
+  color: var(--dark-gold) !important;
+  background: #28251e !important;
+  border-color: #78633d !important;
+}
+
+input, textarea, select {
+  color: var(--dark-text) !important;
+  background: #171c22 !important;
+  border-color: var(--dark-border) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #777f89 !important;
+}
+
+button {
+  color: inherit;
+}
+
+button:hover {
+  border-color: #806b45;
+}
+
+.status-pill,
+.coming-tag,
+.evidence-score {
+  background: #28251e !important;
+  color: var(--dark-gold) !important;
+  border-color: #51432d !important;
+}
+
+.section-kicker,
+.eyebrow,
+.result-label,
+.nav-new {
+  color: var(--dark-gold) !important;
+}
+
+.markdown-content,
+.markdown-content p,
+.markdown-content li {
+  color: #c2c6cc !important;
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3,
+.markdown-content strong {
+  color: var(--dark-text) !important;
+}
+
+.markdown-content a,
+.evidence-card a {
+  color: var(--dark-gold) !important;
+}
+
+.orbit-ring {
+  border-color: rgba(210,180,119,.25) !important;
+}
+
+.orbit-node {
+  background: var(--dark-gold) !important;
+  box-shadow: 0 0 15px rgba(210,180,119,.55);
+}
+
+.agent-icon {
+  border-color: var(--dark-border);
+}
+
+.app-footer {
+  border-top-color: var(--dark-border) !important;
+}
+
+.ambient {
+  opacity: .16 !important;
+}
+
+::selection {
+  background: rgba(210,180,119,.35);
+  color: white;
+}
+
+/* Dark theme cursor glow */
+.cursor-light::after {
+  background: radial-gradient(
+    230px circle at var(--mx,50%) var(--my,50%),
+    rgba(210,180,119,.22),
+    rgba(210,180,119,.07) 45%,
+    transparent 78%
+  ) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}

@@ -1,0 +1,1066 @@
+{
+  "dataset_name": "SYNTHORA Research Evaluation Benchmark",
+  "version": "1.0.0",
+  "description": "Human-labelled benchmark cases for evaluating retrieval, evidence quality, faithfulness and citation accuracy.",
+  "annotation_guidelines": {
+    "relevant_source_urls": "Add URLs independently judged relevant to the research question.",
+    "reference_answer": "Add a human-reviewed reference answer supported by reliable evidence.",
+    "reference_claims": "Break the reference answer into individually verifiable factual claims.",
+    "claim_evidence_pairs": "Map each reference claim to the source URLs that support it.",
+    "annotations_status": "Use pending until all required ground-truth annotations are reviewed. Use complete only after human review."
+  },
+  "benchmark_cases": [
+    {
+      "case_id": "BENCH-001",
+      "question": "What are the major applications and limitations of artificial intelligence?",
+      "relevant_source_urls": [
+        "https://www.oecd.org/en/topics/artificial-intelligence.html",
+        "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf",
+        "https://hai.stanford.edu/ai-index",
+        "https://www.oecd.org/en/topics/ai-principles.html"
+      ],
+      "reference_answer": "Artificial intelligence (AI) has applications across healthcare, education, transportation, finance, cybersecurity, scientific research, business automation and environmental monitoring.\nAI can support medical image analysis, assist educational personalization, improve fraud detection, automate repetitive tasks, support scientific discovery and help optimize transportation and energy systems.\nHowever, AI has important limitations. Its performance depends on the quality and relevance of training data. It can produce inaccurate outputs, reflect biases in data, create privacy and security risks, and lack transparency or explainability. AI systems may also experience performance changes when real-world conditions or data change. Their outputs therefore require appropriate testing, human oversight and risk management.\nAI should be treated as a tool that supports human decision-making rather than an automatically reliable replacement for human judgment. Its benefits depend on responsible design, deployment and monitoring.",
+      "reference_claims": [
+        {
+          "claim_id": "BENCH-001-CLAIM-01",
+          "claim": "Artificial intelligence is used in healthcare, commerce, transportation, cybersecurity and scientific research."
+        },
+        {
+          "claim_id": "BENCH-001-CLAIM-02",
+          "claim": "AI systems can generate predictions, recommendations and decisions that influence real or virtual environments."
+        },
+        {
+          "claim_id": "BENCH-001-CLAIM-03",
+          "claim": "AI systems can produce inaccurate or unreliable outputs, particularly when they do not generalize well to new data or conditions."
+        },
+        {
+          "claim_id": "BENCH-001-CLAIM-04",
+          "claim": "AI systems can create risks involving privacy, security, fairness and harmful bias."
+        },
+        {
+          "claim_id": "BENCH-001-CLAIM-05",
+          "claim": "AI systems may lack sufficient transparency, explainability and interpretability."
+        },
+        {
+          "claim_id": "BENCH-001-CLAIM-06",
+          "claim": "Human oversight, ongoing testing and risk management are important for responsible AI development and deployment."
+        }
+      ],
+      "claim_evidence_pairs": [
+        {
+          "claim_id": "BENCH-001-CLAIM-01",
+          "claim": "Artificial intelligence is used in healthcare, commerce, transportation, cybersecurity and scientific research.",
+          "supporting_source_urls": [
+            "https://www.oecd.org/en/topics/artificial-intelligence.html",
+            "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf",
+            "https://hai.stanford.edu/ai-index"
+          ]
+        },
+        {
+          "claim_id": "BENCH-001-CLAIM-02",
+          "claim": "AI systems can generate predictions, recommendations and decisions that influence real or virtual environments.",
+          "supporting_source_urls": [
+            "https://www.oecd.org/en/topics/artificial-intelligence.html",
+            "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf",
+            "https://www.oecd.org/en/topics/ai-principles.html"
+          ]
+        },
+        {
+          "claim_id": "BENCH-001-CLAIM-03",
+          "claim": "AI systems can produce inaccurate or unreliable outputs, particularly when they do not generalize well to new data or conditions.",
+          "supporting_source_urls": [
+            "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-001-CLAIM-04",
+          "claim": "AI systems can create risks involving privacy, security, fairness and harmful bias.",
+          "supporting_source_urls": [
+            "https://www.oecd.org/en/topics/artificial-intelligence.html",
+            "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf",
+            "https://www.oecd.org/en/topics/ai-principles.html"
+          ]
+        },
+        {
+          "claim_id": "BENCH-001-CLAIM-05",
+          "claim": "AI systems may lack sufficient transparency, explainability and interpretability.",
+          "supporting_source_urls": [
+            "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-001-CLAIM-06",
+          "claim": "Human oversight, ongoing testing and risk management are important for responsible AI development and deployment.",
+          "supporting_source_urls": [
+            "https://www.oecd.org/en/topics/artificial-intelligence.html",
+            "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf",
+            "https://www.oecd.org/en/topics/ai-principles.html"
+          ]
+        }
+      ],
+      "annotations_status": "complete"
+    },
+    {
+      "case_id": "BENCH-002",
+      "question": "How does machine learning differ from traditional programming?",
+      "relevant_source_urls": [
+        "https://www.ibm.com/think/topics/machine-learning",
+        "https://www.ibm.com/think/topics/artificial-intelligence",
+        "https://www.britannica.com/technology/machine-learning",
+        "https://www.ibm.com/think/topics/supervised-learning"
+      ],
+      "reference_answer": "Traditional programming uses explicitly written rules and instructions supplied by programmers to process input data and produce outputs.\nMachine learning uses algorithms that learn patterns from training data to make predictions or decisions without requiring every rule to be explicitly programmed.\nTraditional programming depends mainly on predefined logic, while machine learning learns patterns and relationships from examples in data.\nMachine learning is useful for complex pattern recognition, classification, prediction and data analysis tasks.\nMachine learning performance depends on data quality, model selection, training methods and evaluation.",
+      "reference_claims": [
+        {
+          "claim_id": "BENCH-002-CLAIM-01",
+          "claim": "Traditional programming relies on explicitly written rules and instructions to process input data and produce outputs."
+        },
+        {
+          "claim_id": "BENCH-002-CLAIM-02",
+          "claim": "Machine learning algorithms learn patterns from training data to generate predictions or decisions."
+        },
+        {
+          "claim_id": "BENCH-002-CLAIM-03",
+          "claim": "Traditional programming primarily follows predefined logic, whereas machine learning derives patterns from data."
+        },
+        {
+          "claim_id": "BENCH-002-CLAIM-04",
+          "claim": "Machine learning is commonly used for pattern recognition, classification and prediction tasks."
+        },
+        {
+          "claim_id": "BENCH-002-CLAIM-05",
+          "claim": "Machine learning performance depends on data quality, model selection, training methods and evaluation."
+        }
+      ],
+      "claim_evidence_pairs": [
+        {
+          "claim_id": "BENCH-002-CLAIM-01",
+          "claim": "Traditional programming relies on explicitly written rules and instructions to process input data and produce outputs.",
+          "supporting_source_urls": [
+            "https://www.ibm.com/think/topics/machine-learning",
+            "https://www.ibm.com/think/topics/artificial-intelligence"
+          ]
+        },
+        {
+          "claim_id": "BENCH-002-CLAIM-02",
+          "claim": "Machine learning algorithms learn patterns from training data to generate predictions or decisions.",
+          "supporting_source_urls": [
+            "https://www.ibm.com/think/topics/machine-learning",
+            "https://www.britannica.com/technology/machine-learning"
+          ]
+        },
+        {
+          "claim_id": "BENCH-002-CLAIM-03",
+          "claim": "Traditional programming primarily follows predefined logic, whereas machine learning derives patterns from data.",
+          "supporting_source_urls": [
+            "https://www.ibm.com/think/topics/machine-learning",
+            "https://www.ibm.com/think/topics/artificial-intelligence",
+            "https://www.britannica.com/technology/machine-learning"
+          ]
+        },
+        {
+          "claim_id": "BENCH-002-CLAIM-04",
+          "claim": "Machine learning is commonly used for pattern recognition, classification and prediction tasks.",
+          "supporting_source_urls": [
+            "https://www.ibm.com/think/topics/machine-learning",
+            "https://www.britannica.com/technology/machine-learning",
+            "https://www.ibm.com/think/topics/supervised-learning"
+          ]
+        },
+        {
+          "claim_id": "BENCH-002-CLAIM-05",
+          "claim": "Machine learning performance depends on data quality, model selection, training methods and evaluation.",
+          "supporting_source_urls": [
+            "https://www.ibm.com/think/topics/machine-learning",
+            "https://www.britannica.com/technology/machine-learning"
+          ]
+        }
+      ],
+      "annotations_status": "complete"
+    },
+    {
+      "case_id": "BENCH-003",
+      "question": "What are the benefits and risks of artificial intelligence in healthcare?",
+      "relevant_source_urls": [
+        "https://www.who.int/publications/i/item/9789240029200",
+        "https://www.who.int/publications/i/item/9789240078871",
+        "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+        "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+      ],
+      "reference_answer": "Artificial intelligence has several potential applications in healthcare, including medical image analysis, clinical decision support, disease detection and healthcare research.\nAI systems can help healthcare professionals analyze large datasets, identify patterns and support clinical decision-making.\nAI may improve healthcare efficiency, assist early detection and support the development of personalized treatment approaches.\nHowever, AI systems can produce inaccurate predictions and may perform poorly when used with data or populations different from those used during development.\nHealthcare AI can create risks involving patient privacy, data security, bias, fairness and transparency.\nExcessive reliance on AI recommendations may create patient safety risks, so qualified healthcare professionals should retain appropriate oversight.\nResponsible healthcare AI requires clinical validation, continuous monitoring, appropriate regulation and protection of patient rights.",
+      "reference_claims": [
+        {
+          "claim_id": "BENCH-003-CLAIM-01",
+          "claim": "AI is used in healthcare for medical image analysis, disease detection and clinical decision support."
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-02",
+          "claim": "AI systems can analyze large healthcare datasets and identify patterns that may assist clinical decision-making."
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-03",
+          "claim": "AI can support early disease detection and personalized treatment approaches."
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-04",
+          "claim": "AI systems can produce inaccurate predictions and may perform poorly on data that differs from their training data."
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-05",
+          "claim": "Healthcare AI systems can create patient privacy and data security risks."
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-06",
+          "claim": "Bias in healthcare AI can contribute to unfair outcomes for different patient populations."
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-07",
+          "claim": "Human oversight and clinical validation are important for safe healthcare AI deployment."
+        }
+      ],
+      "claim_evidence_pairs": [
+        {
+          "claim_id": "BENCH-003-CLAIM-01",
+          "claim": "AI is used in healthcare for medical image analysis, disease detection and clinical decision support.",
+          "supporting_source_urls": [
+            "https://www.who.int/publications/i/item/9789240029200",
+            "https://www.who.int/publications/i/item/9789240078871",
+            "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices"
+          ]
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-02",
+          "claim": "AI systems can analyze large healthcare datasets and identify patterns that may assist clinical decision-making.",
+          "supporting_source_urls": [
+            "https://www.who.int/publications/i/item/9789240029200",
+            "https://www.who.int/publications/i/item/9789240078871",
+            "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices"
+          ]
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-03",
+          "claim": "AI can support early disease detection and personalized treatment approaches.",
+          "supporting_source_urls": [
+            "https://www.who.int/publications/i/item/9789240029200",
+            "https://www.who.int/publications/i/item/9789240078871",
+            "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices"
+          ]
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-04",
+          "claim": "AI systems can produce inaccurate predictions and may perform poorly on data that differs from their training data.",
+          "supporting_source_urls": [
+            "https://www.who.int/publications/i/item/9789240078871",
+            "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-05",
+          "claim": "Healthcare AI systems can create patient privacy and data security risks.",
+          "supporting_source_urls": [
+            "https://www.who.int/publications/i/item/9789240029200",
+            "https://www.who.int/publications/i/item/9789240078871",
+            "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-06",
+          "claim": "Bias in healthcare AI can contribute to unfair outcomes for different patient populations.",
+          "supporting_source_urls": [
+            "https://www.who.int/publications/i/item/9789240029200",
+            "https://www.who.int/publications/i/item/9789240078871",
+            "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-003-CLAIM-07",
+          "claim": "Human oversight and clinical validation are important for safe healthcare AI deployment.",
+          "supporting_source_urls": [
+            "https://www.who.int/publications/i/item/9789240029200",
+            "https://www.who.int/publications/i/item/9789240078871",
+            "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+            "https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf"
+          ]
+        }
+      ],
+      "annotations_status": "complete"
+    },
+    {
+      "case_id": "BENCH-004",
+      "question": "How can artificial intelligence improve education?",
+      "relevant_source_urls": [
+        "https://www.unesco.org/en/digital-education/artificial-intelligence",
+        "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+        "https://www.ed.gov/sites/ed/files/documents/ai-report/ai-report.pdf",
+        "https://www.oecd.org/en/topics/artificial-intelligence.html"
+      ],
+      "reference_answer": "Artificial intelligence can support education by providing personalized learning experiences and adapting educational content to students' needs.\nAI-powered educational tools can assist teachers with lesson preparation, feedback, assessment and administrative tasks.\nIntelligent tutoring systems can provide students with additional explanations, practice activities and learning support.\nAI can help analyze educational data to identify learning difficulties and support timely interventions.\nHowever, AI in education creates risks involving inaccurate information, algorithmic bias, student privacy and data security.\nExcessive dependence on AI may reduce opportunities for independent thinking and direct human interaction.\nResponsible educational AI requires teacher supervision, age-appropriate use, transparency, data protection and equitable access.",
+      "reference_claims": [
+        {
+          "claim_id": "BENCH-004-CLAIM-01",
+          "claim": "AI can personalize educational content according to individual students' learning needs."
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-02",
+          "claim": "AI tools can assist teachers with lesson preparation, feedback and assessment."
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-03",
+          "claim": "Intelligent tutoring systems can provide additional explanations and learning support to students."
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-04",
+          "claim": "AI can analyze educational data to identify learning difficulties and support interventions."
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-05",
+          "claim": "Educational AI can produce inaccurate information and reflect biases in its training data."
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-06",
+          "claim": "The use of AI in education creates student privacy and data security concerns."
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-07",
+          "claim": "Human teacher oversight and responsible AI governance are important for educational AI deployment."
+        }
+      ],
+      "claim_evidence_pairs": [
+        {
+          "claim_id": "BENCH-004-CLAIM-01",
+          "claim": "AI can personalize educational content according to individual students' learning needs.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/en/digital-education/artificial-intelligence",
+            "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research"
+          ]
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-02",
+          "claim": "AI tools can assist teachers with lesson preparation, feedback and assessment.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+            "https://www.ed.gov/sites/ed/files/documents/ai-report/ai-report.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-03",
+          "claim": "Intelligent tutoring systems can provide additional explanations and learning support to students.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+            "https://www.ed.gov/sites/ed/files/documents/ai-report/ai-report.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-04",
+          "claim": "AI can analyze educational data to identify learning difficulties and support interventions.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+            "https://www.ed.gov/sites/ed/files/documents/ai-report/ai-report.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-05",
+          "claim": "Educational AI can produce inaccurate information and reflect biases in its training data.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/en/digital-education/artificial-intelligence",
+            "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+            "https://www.oecd.org/en/topics/artificial-intelligence.html"
+          ]
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-06",
+          "claim": "The use of AI in education creates student privacy and data security concerns.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/en/digital-education/artificial-intelligence",
+            "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research"
+          ]
+        },
+        {
+          "claim_id": "BENCH-004-CLAIM-07",
+          "claim": "Human teacher oversight and responsible AI governance are important for educational AI deployment.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/en/digital-education/artificial-intelligence",
+            "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+            "https://www.ed.gov/sites/ed/files/documents/ai-report/ai-report.pdf"
+          ]
+        }
+      ],
+      "annotations_status": "complete"
+    },
+    {
+      "case_id": "BENCH-005",
+      "question": "What are the major causes and impacts of climate change?",
+      "relevant_source_urls": [
+        "https://www.ipcc.ch/report/ar6/syr/",
+        "https://climate.nasa.gov/causes/",
+        "https://climate.nasa.gov/effects/",
+        "https://www.un.org/en/climatechange/science/causes-effects-climate-change"
+      ],
+      "reference_answer": "Climate change refers to long-term changes in Earth's temperatures and weather patterns, with recent global warming primarily driven by human activities.\nThe main human causes include burning fossil fuels, deforestation, industrial activities and agriculture, which increase greenhouse gas concentrations in the atmosphere.\nGreenhouse gases such as carbon dioxide and methane trap heat and contribute to the warming of Earth's climate system.\nMajor impacts include rising temperatures, melting glaciers, sea-level rise, changes in precipitation patterns and more frequent or intense heat extremes.\nClimate change can affect ecosystems, biodiversity, agriculture, water availability, infrastructure and human health.\nThe severity of future impacts depends on greenhouse gas emissions, adaptation measures and the level of global warming.",
+      "reference_claims": [
+        {
+          "claim_id": "BENCH-005-CLAIM-01",
+          "claim": "Recent global warming is primarily driven by human activities that increase greenhouse gas concentrations."
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-02",
+          "claim": "Burning fossil fuels is a major source of carbon dioxide emissions."
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-03",
+          "claim": "Deforestation and agriculture contribute to greenhouse gas emissions and climate change."
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-04",
+          "claim": "Greenhouse gases trap heat and influence Earth's climate system."
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-05",
+          "claim": "Climate change contributes to rising temperatures, melting glaciers and sea-level rise."
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-06",
+          "claim": "Climate change affects ecosystems, biodiversity, agriculture, water resources and human health."
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-07",
+          "claim": "The severity of future climate impacts depends partly on future greenhouse gas emissions and adaptation measures."
+        }
+      ],
+      "claim_evidence_pairs": [
+        {
+          "claim_id": "BENCH-005-CLAIM-01",
+          "claim": "Recent global warming is primarily driven by human activities that increase greenhouse gas concentrations.",
+          "supporting_source_urls": [
+            "https://www.ipcc.ch/report/ar6/syr/",
+            "https://climate.nasa.gov/causes/",
+            "https://www.un.org/en/climatechange/science/causes-effects-climate-change"
+          ]
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-02",
+          "claim": "Burning fossil fuels is a major source of carbon dioxide emissions.",
+          "supporting_source_urls": [
+            "https://www.ipcc.ch/report/ar6/syr/",
+            "https://climate.nasa.gov/causes/"
+          ]
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-03",
+          "claim": "Deforestation and agriculture contribute to greenhouse gas emissions and climate change.",
+          "supporting_source_urls": [
+            "https://www.ipcc.ch/report/ar6/syr/",
+            "https://climate.nasa.gov/causes/",
+            "https://www.un.org/en/climatechange/science/causes-effects-climate-change"
+          ]
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-04",
+          "claim": "Greenhouse gases trap heat and influence Earth's climate system.",
+          "supporting_source_urls": [
+            "https://www.ipcc.ch/report/ar6/syr/",
+            "https://climate.nasa.gov/causes/"
+          ]
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-05",
+          "claim": "Climate change contributes to rising temperatures, melting glaciers and sea-level rise.",
+          "supporting_source_urls": [
+            "https://www.ipcc.ch/report/ar6/syr/",
+            "https://climate.nasa.gov/effects/",
+            "https://www.un.org/en/climatechange/science/causes-effects-climate-change"
+          ]
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-06",
+          "claim": "Climate change affects ecosystems, biodiversity, agriculture, water resources and human health.",
+          "supporting_source_urls": [
+            "https://www.ipcc.ch/report/ar6/syr/",
+            "https://climate.nasa.gov/effects/",
+            "https://www.un.org/en/climatechange/science/causes-effects-climate-change"
+          ]
+        },
+        {
+          "claim_id": "BENCH-005-CLAIM-07",
+          "claim": "The severity of future climate impacts depends partly on future greenhouse gas emissions and adaptation measures.",
+          "supporting_source_urls": [
+            "https://www.ipcc.ch/report/ar6/syr/",
+            "https://www.un.org/en/climatechange/science/causes-effects-climate-change"
+          ]
+        }
+      ],
+      "annotations_status": "complete"
+    },
+    {
+      "case_id": "BENCH-006",
+      "question": "What are the most common cybersecurity threats and how can organizations prevent them?",
+      "relevant_source_urls": [
+        "https://www.cisa.gov/secure-our-world",
+        "https://www.nist.gov/cyberframework",
+        "https://www.ibm.com/think/topics/cyber-attack",
+        "https://www.cisa.gov/topics/cyber-threats-and-advisories"
+      ],
+      "reference_answer": "Common cybersecurity threats include phishing, malware, ransomware, password attacks, social engineering and exploitation of software vulnerabilities.\nPhishing attempts trick people into revealing sensitive information or opening malicious links and attachments.\nMalware is malicious software designed to disrupt systems, steal information or gain unauthorized access.\nRansomware can prevent access to files or systems and demand payment for restoring access.\nOrganizations can reduce cybersecurity risks by using multifactor authentication, strong unique passwords, software updates and regular data backups.\nSecurity awareness training, access controls, network monitoring and incident response planning also help organizations prevent and manage cyber incidents.\nCybersecurity requires continuous risk assessment and improvement because threats and attack methods change over time.",
+      "reference_claims": [
+        {
+          "claim_id": "BENCH-006-CLAIM-01",
+          "claim": "Phishing is a cybersecurity threat that uses deceptive messages to obtain sensitive information or encourage unsafe actions."
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-02",
+          "claim": "Malware is malicious software that can damage systems, steal information or enable unauthorized access."
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-03",
+          "claim": "Ransomware can restrict access to files or systems and demand payment."
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-04",
+          "claim": "Multifactor authentication and strong unique passwords help protect accounts against unauthorized access."
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-05",
+          "claim": "Regular software updates help address known security vulnerabilities."
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-06",
+          "claim": "Regular data backups can help organizations recover from ransomware and other disruptive incidents."
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-07",
+          "claim": "Security awareness training, access controls and incident response planning help organizations manage cybersecurity risks."
+        }
+      ],
+      "claim_evidence_pairs": [
+        {
+          "claim_id": "BENCH-006-CLAIM-01",
+          "claim": "Phishing is a cybersecurity threat that uses deceptive messages to obtain sensitive information or encourage unsafe actions.",
+          "supporting_source_urls": [
+            "https://www.cisa.gov/secure-our-world",
+            "https://www.ibm.com/think/topics/cyber-attack",
+            "https://www.cisa.gov/topics/cyber-threats-and-advisories"
+          ]
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-02",
+          "claim": "Malware is malicious software that can damage systems, steal information or enable unauthorized access.",
+          "supporting_source_urls": [
+            "https://www.ibm.com/think/topics/cyber-attack",
+            "https://www.cisa.gov/topics/cyber-threats-and-advisories"
+          ]
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-03",
+          "claim": "Ransomware can restrict access to files or systems and demand payment.",
+          "supporting_source_urls": [
+            "https://www.ibm.com/think/topics/cyber-attack",
+            "https://www.cisa.gov/topics/cyber-threats-and-advisories"
+          ]
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-04",
+          "claim": "Multifactor authentication and strong unique passwords help protect accounts against unauthorized access.",
+          "supporting_source_urls": [
+            "https://www.cisa.gov/secure-our-world",
+            "https://www.nist.gov/cyberframework"
+          ]
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-05",
+          "claim": "Regular software updates help address known security vulnerabilities.",
+          "supporting_source_urls": [
+            "https://www.cisa.gov/secure-our-world",
+            "https://www.nist.gov/cyberframework"
+          ]
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-06",
+          "claim": "Regular data backups can help organizations recover from ransomware and other disruptive incidents.",
+          "supporting_source_urls": [
+            "https://www.cisa.gov/secure-our-world",
+            "https://www.nist.gov/cyberframework",
+            "https://www.cisa.gov/topics/cyber-threats-and-advisories"
+          ]
+        },
+        {
+          "claim_id": "BENCH-006-CLAIM-07",
+          "claim": "Security awareness training, access controls and incident response planning help organizations manage cybersecurity risks.",
+          "supporting_source_urls": [
+            "https://www.cisa.gov/secure-our-world",
+            "https://www.nist.gov/cyberframework",
+            "https://www.cisa.gov/topics/cyber-threats-and-advisories"
+          ]
+        }
+      ],
+      "annotations_status": "complete"
+    },
+    {
+      "case_id": "BENCH-007",
+      "question": "How do solar and wind energy compare as renewable energy sources?",
+      "relevant_source_urls": [
+        "https://www.energy.gov/eere/solar/solar-energy-technologies-office",
+        "https://www.energy.gov/eere/wind/how-does-wind-turbine-work",
+        "https://www.iea.org/energy-system/renewables",
+        "https://www.irena.org/Publications"
+      ],
+      "reference_answer": "Solar energy converts sunlight into electricity using photovoltaic panels or other solar technologies, while wind energy uses turbines to convert the kinetic energy of moving air into electricity.\nBoth are renewable energy sources that generate electricity without directly burning fossil fuels during operation.\nSolar power depends on sunlight and is generally strongest during daylight hours, while wind power depends on local wind conditions and can generate electricity at different times of day.\nSolar installations can be placed on rooftops and open land, whereas wind turbines are commonly installed in suitable onshore or offshore locations.\nBoth technologies have variable output and require suitable locations, grid integration and, where needed, energy storage or other flexible power sources.\nTheir environmental impacts differ: solar projects require materials and land, while wind projects can affect landscapes, birds and bats.\nThe best choice depends on local climate, geography, costs, available land, grid conditions and energy requirements.",
+      "reference_claims": [
+        {
+          "claim_id": "BENCH-007-CLAIM-01",
+          "claim": "Solar photovoltaic panels convert sunlight into electricity."
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-02",
+          "claim": "Wind turbines convert the energy of moving air into electricity."
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-03",
+          "claim": "Solar and wind are renewable energy sources."
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-04",
+          "claim": "Solar electricity generation depends on available sunlight."
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-05",
+          "claim": "Wind electricity generation depends on local wind conditions."
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-06",
+          "claim": "Both technologies have variable electricity output."
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-07",
+          "claim": "Solar and wind projects have different land-use and environmental impacts."
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-08",
+          "claim": "The suitability of solar or wind depends on local geography, climate, cost and grid conditions."
+        }
+      ],
+      "claim_evidence_pairs": [
+        {
+          "claim_id": "BENCH-007-CLAIM-01",
+          "claim": "Solar photovoltaic panels convert sunlight into electricity.",
+          "supporting_source_urls": [
+            "https://www.energy.gov/eere/solar/solar-energy-technologies-office",
+            "https://www.energy.gov/eere/wind/how-does-wind-turbine-work"
+          ]
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-02",
+          "claim": "Wind turbines convert the energy of moving air into electricity.",
+          "supporting_source_urls": [
+            "https://www.energy.gov/eere/wind/how-does-wind-turbine-work",
+            "https://www.iea.org/energy-system/renewables"
+          ]
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-03",
+          "claim": "Solar and wind are renewable energy sources.",
+          "supporting_source_urls": [
+            "https://www.energy.gov/eere/solar/solar-energy-technologies-office",
+            "https://www.iea.org/energy-system/renewables"
+          ]
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-04",
+          "claim": "Solar electricity generation depends on available sunlight.",
+          "supporting_source_urls": [
+            "https://www.energy.gov/eere/solar/solar-energy-technologies-office",
+            "https://www.iea.org/energy-system/renewables"
+          ]
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-05",
+          "claim": "Wind electricity generation depends on local wind conditions.",
+          "supporting_source_urls": [
+            "https://www.energy.gov/eere/wind/how-does-wind-turbine-work",
+            "https://www.iea.org/energy-system/renewables"
+          ]
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-06",
+          "claim": "Both technologies have variable electricity output.",
+          "supporting_source_urls": [
+            "https://www.energy.gov/eere/solar/solar-energy-technologies-office",
+            "https://www.energy.gov/eere/wind/how-does-wind-turbine-work",
+            "https://www.iea.org/energy-system/renewables"
+          ]
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-07",
+          "claim": "Solar and wind projects have different land-use and environmental impacts.",
+          "supporting_source_urls": [
+            "https://www.energy.gov/eere/solar/solar-energy-technologies-office",
+            "https://www.energy.gov/eere/wind/how-does-wind-turbine-work",
+            "https://www.iea.org/energy-system/renewables",
+            "https://www.irena.org/Publications"
+          ]
+        },
+        {
+          "claim_id": "BENCH-007-CLAIM-08",
+          "claim": "The suitability of solar or wind depends on local geography, climate, cost and grid conditions.",
+          "supporting_source_urls": [
+            "https://www.energy.gov/eere/solar/solar-energy-technologies-office",
+            "https://www.energy.gov/eere/wind/how-does-wind-turbine-work",
+            "https://www.iea.org/energy-system/renewables",
+            "https://www.irena.org/Publications"
+          ]
+        }
+      ],
+      "annotations_status": "complete"
+    },
+    {
+      "case_id": "BENCH-008",
+      "question": "How can scientific research findings be evaluated for reliability and reproducibility?",
+      "relevant_source_urls": [
+        "https://www.nationalacademies.org/projects/DBASSE-BBCSS-17-03/publication/25303",
+        "https://grants.nih.gov/policy-and-compliance/policy-topics/reproducibility",
+        "https://www.nature.com/nature/editorial-policies/reporting-standards",
+        "https://www.nationalacademies.org/read/25303/chapter/5"
+      ],
+      "reference_answer": "Scientific research findings are more reliable when they are based on well-designed methods, appropriate data collection and unbiased analysis.\nResearchers should examine whether the research question, study design, sample size, measurements and statistical methods are suitable for the conclusions.\nThe methods, data, materials, analysis procedures and limitations should be reported clearly so that other researchers can assess the work.\nReproducibility involves obtaining consistent computational results using the same data, methods and analysis procedures.\nReplication involves conducting an independent study to test whether earlier findings or conclusions can be confirmed.\nIndependent review, repeated studies, transparent reporting and access to relevant data and code can strengthen confidence in research findings.\nA failure to reproduce or replicate a result does not automatically prove that the original study was wrong; differences in methods, data or context may contribute.",
+      "reference_claims": [
+        {
+          "claim_id": "BENCH-008-CLAIM-01",
+          "claim": "Well-designed research methods and unbiased analysis improve scientific rigor."
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-02",
+          "claim": "Study design, sample size, measurements and statistical methods should be appropriate for the research question."
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-03",
+          "claim": "Transparent reporting allows other researchers to evaluate research methods and conclusions."
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-04",
+          "claim": "Reproducibility involves obtaining consistent computational results using the same data and methods."
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-05",
+          "claim": "Replication involves independently conducting a study to test earlier findings."
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-06",
+          "claim": "Sharing relevant data, code, materials and protocols can support reproducibility."
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-07",
+          "claim": "Independent review and repeated studies can strengthen confidence in research findings."
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-08",
+          "claim": "Failure to reproduce a result does not automatically prove that the original research was incorrect."
+        }
+      ],
+      "claim_evidence_pairs": [
+        {
+          "claim_id": "BENCH-008-CLAIM-01",
+          "claim": "Well-designed research methods and unbiased analysis improve scientific rigor.",
+          "supporting_source_urls": [
+            "https://www.nationalacademies.org/projects/DBASSE-BBCSS-17-03/publication/25303",
+            "https://grants.nih.gov/policy-and-compliance/policy-topics/reproducibility"
+          ]
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-02",
+          "claim": "Study design, sample size, measurements and statistical methods should be appropriate for the research question.",
+          "supporting_source_urls": [
+            "https://grants.nih.gov/policy-and-compliance/policy-topics/reproducibility"
+          ]
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-03",
+          "claim": "Transparent reporting allows other researchers to evaluate research methods and conclusions.",
+          "supporting_source_urls": [
+            "https://www.nationalacademies.org/projects/DBASSE-BBCSS-17-03/publication/25303",
+            "https://www.nature.com/nature/editorial-policies/reporting-standards",
+            "https://www.nationalacademies.org/read/25303/chapter/5"
+          ]
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-04",
+          "claim": "Reproducibility involves obtaining consistent computational results using the same data and methods.",
+          "supporting_source_urls": [
+            "https://www.nationalacademies.org/projects/DBASSE-BBCSS-17-03/publication/25303",
+            "https://www.nationalacademies.org/read/25303/chapter/5"
+          ]
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-05",
+          "claim": "Replication involves independently conducting a study to test earlier findings.",
+          "supporting_source_urls": [
+            "https://www.nationalacademies.org/projects/DBASSE-BBCSS-17-03/publication/25303",
+            "https://www.nationalacademies.org/read/25303/chapter/5"
+          ]
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-06",
+          "claim": "Sharing relevant data, code, materials and protocols can support reproducibility.",
+          "supporting_source_urls": [
+            "https://www.nationalacademies.org/projects/DBASSE-BBCSS-17-03/publication/25303",
+            "https://www.nature.com/nature/editorial-policies/reporting-standards"
+          ]
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-07",
+          "claim": "Independent review and repeated studies can strengthen confidence in research findings.",
+          "supporting_source_urls": [
+            "https://www.nationalacademies.org/projects/DBASSE-BBCSS-17-03/publication/25303",
+            "https://grants.nih.gov/policy-and-compliance/policy-topics/reproducibility",
+            "https://www.nationalacademies.org/read/25303/chapter/5"
+          ]
+        },
+        {
+          "claim_id": "BENCH-008-CLAIM-08",
+          "claim": "Failure to reproduce a result does not automatically prove that the original research was incorrect.",
+          "supporting_source_urls": [
+            "https://www.nationalacademies.org/projects/DBASSE-BBCSS-17-03/publication/25303",
+            "https://www.nationalacademies.org/read/25303/chapter/5"
+          ]
+        }
+      ],
+      "annotations_status": "complete"
+    },
+    {
+      "case_id": "BENCH-009",
+      "question": "What factors influence inflation and its effects on an economy?",
+      "relevant_source_urls": [
+        "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+        "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/what-causes-inflation",
+        "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html",
+        "https://www.imf.org/en/blogs/articles/2024/10/16/global-inflationary-episode-offers-lessons-for-monetary-policy"
+      ],
+      "reference_answer": "Inflation is a sustained increase in the general price level of goods and services in an economy, reducing the purchasing power of money.\nDemand-pull inflation occurs when demand for goods and services grows faster than the economy's ability to supply them.\nCost-push inflation occurs when production costs, such as energy, raw materials and labour, increase and businesses pass those costs on through higher prices.\nSupply-chain disruptions, shortages, natural disasters and global commodity price increases can contribute to inflation.\nMonetary conditions, including money supply, interest rates and credit growth, can influence overall demand and inflation.\nInflation expectations also matter because households and businesses may adjust wages and prices based on what they expect inflation to be.\nInflation reduces household purchasing power when income does not keep pace with rising prices and can make saving and financial planning more difficult.\nHigh or unpredictable inflation creates uncertainty for consumers and businesses and can affect investment, production and economic growth.",
+      "reference_claims": [
+        {
+          "claim_id": "BENCH-009-CLAIM-01",
+          "claim": "Inflation is a sustained increase in the general price level of goods and services."
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-02",
+          "claim": "Demand growing faster than available supply can cause demand-pull inflation."
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-03",
+          "claim": "Rising production costs can cause cost-push inflation."
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-04",
+          "claim": "Supply disruptions and shortages can contribute to inflation."
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-05",
+          "claim": "Monetary conditions and interest rates can influence inflation."
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-06",
+          "claim": "Inflation expectations can influence wage and price-setting decisions."
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-07",
+          "claim": "Inflation reduces purchasing power when household incomes do not keep pace with prices."
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-08",
+          "claim": "High or unpredictable inflation can create uncertainty for businesses and consumers."
+        }
+      ],
+      "claim_evidence_pairs": [
+        {
+          "claim_id": "BENCH-009-CLAIM-01",
+          "claim": "Inflation is a sustained increase in the general price level of goods and services.",
+          "supporting_source_urls": [
+            "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+            "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/what-causes-inflation",
+            "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html"
+          ]
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-02",
+          "claim": "Demand growing faster than available supply can cause demand-pull inflation.",
+          "supporting_source_urls": [
+            "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+            "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/what-causes-inflation",
+            "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html"
+          ]
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-03",
+          "claim": "Rising production costs can cause cost-push inflation.",
+          "supporting_source_urls": [
+            "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+            "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/what-causes-inflation",
+            "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html"
+          ]
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-04",
+          "claim": "Supply disruptions and shortages can contribute to inflation.",
+          "supporting_source_urls": [
+            "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+            "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html",
+            "https://www.imf.org/en/blogs/articles/2024/10/16/global-inflationary-episode-offers-lessons-for-monetary-policy"
+          ]
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-05",
+          "claim": "Monetary conditions and interest rates can influence inflation.",
+          "supporting_source_urls": [
+            "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+            "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/what-causes-inflation",
+            "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html"
+          ]
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-06",
+          "claim": "Inflation expectations can influence wage and price-setting decisions.",
+          "supporting_source_urls": [
+            "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/what-causes-inflation",
+            "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html"
+          ]
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-07",
+          "claim": "Inflation reduces purchasing power when household incomes do not keep pace with prices.",
+          "supporting_source_urls": [
+            "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+            "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/what-causes-inflation",
+            "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html"
+          ]
+        },
+        {
+          "claim_id": "BENCH-009-CLAIM-08",
+          "claim": "High or unpredictable inflation can create uncertainty for businesses and consumers.",
+          "supporting_source_urls": [
+            "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+            "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/what-causes-inflation",
+            "https://www.imf.org/en/blogs/articles/2024/10/16/global-inflationary-episode-offers-lessons-for-monetary-policy"
+          ]
+        }
+      ],
+      "annotations_status": "complete"
+    },
+    {
+      "case_id": "BENCH-010",
+      "question": "What are the major ethical and regulatory challenges of artificial intelligence?",
+      "relevant_source_urls": [
+        "https://www.unesco.org/ethics-ai/en/recommendation",
+        "https://www.oecd.org/en/topics/ai-principles.html",
+        "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+        "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+      ],
+      "reference_answer": "Artificial intelligence raises ethical challenges involving fairness, accountability, transparency, privacy and human rights.\nAI systems can produce biased outcomes when training data or system design reflects existing inequalities.\nLack of transparency can make it difficult for people to understand or challenge decisions made with AI systems.\nAI systems may collect or process personal information, creating privacy and data protection concerns.\nUnreliable AI outputs can cause harm when people rely on them without appropriate human oversight.\nRegulatory frameworks aim to manage risks through requirements related to safety, transparency, accountability and data protection.\nOrganizations should assess risks, test systems, monitor performance and establish clear responsibility throughout the AI lifecycle.\nEffective AI governance should protect human rights while supporting innovation and responsible development.",
+      "reference_claims": [
+        {
+          "claim_id": "BENCH-010-CLAIM-01",
+          "claim": "AI systems can raise fairness and discrimination concerns."
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-02",
+          "claim": "Biased training data can contribute to unfair AI outcomes."
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-03",
+          "claim": "Limited transparency can make AI decisions difficult to understand or challenge."
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-04",
+          "claim": "AI systems can create privacy and data protection risks."
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-05",
+          "claim": "Human oversight is important when AI outputs may affect people."
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-06",
+          "claim": "AI governance frameworks address safety, accountability and transparency."
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-07",
+          "claim": "Organizations should assess and monitor AI risks throughout the system lifecycle."
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-08",
+          "claim": "Responsible AI governance should protect human rights."
+        }
+      ],
+      "claim_evidence_pairs": [
+        {
+          "claim_id": "BENCH-010-CLAIM-01",
+          "claim": "AI systems can raise fairness and discrimination concerns.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/ethics-ai/en/recommendation",
+            "https://www.oecd.org/en/topics/ai-principles.html"
+          ]
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-02",
+          "claim": "Biased training data can contribute to unfair AI outcomes.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/ethics-ai/en/recommendation",
+            "https://www.oecd.org/en/topics/ai-principles.html",
+            "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-03",
+          "claim": "Limited transparency can make AI decisions difficult to understand or challenge.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/ethics-ai/en/recommendation",
+            "https://www.oecd.org/en/topics/ai-principles.html",
+            "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-04",
+          "claim": "AI systems can create privacy and data protection risks.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/ethics-ai/en/recommendation",
+            "https://www.oecd.org/en/topics/ai-principles.html",
+            "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-05",
+          "claim": "Human oversight is important when AI outputs may affect people.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/ethics-ai/en/recommendation",
+            "https://www.oecd.org/en/topics/ai-principles.html",
+            "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+          ]
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-06",
+          "claim": "AI governance frameworks address safety, accountability and transparency.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/ethics-ai/en/recommendation",
+            "https://www.oecd.org/en/topics/ai-principles.html",
+            "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+            "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+          ]
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-07",
+          "claim": "Organizations should assess and monitor AI risks throughout the system lifecycle.",
+          "supporting_source_urls": [
+            "https://www.oecd.org/en/topics/ai-principles.html",
+            "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+            "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+          ]
+        },
+        {
+          "claim_id": "BENCH-010-CLAIM-08",
+          "claim": "Responsible AI governance should protect human rights.",
+          "supporting_source_urls": [
+            "https://www.unesco.org/ethics-ai/en/recommendation",
+            "https://www.oecd.org/en/topics/ai-principles.html"
+          ]
+        }
+      ],
+      "annotations_status": "complete"
+    }
+  ]
+}
